@@ -1,0 +1,1 @@
+To create an XLSX import template, open academic-import-template.csv in Excel or LibreOffice and save it as .xlsx. Keep the column headings unchanged. The import wizard accepts CSV and XLSX with these headers.

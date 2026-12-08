@@ -1,0 +1,613 @@
+{
+  "schemaVersion": "1.0.0",
+  "profile": {
+    "name": "Janidu Madawa",
+    "institution": "Sri Lanka Institute of Information Technology (SLIIT)",
+    "degree": "BSc (Hons) in Information Technology",
+    "specialisation": "Information Technology",
+    "expectedGraduation": 2027,
+    "currentAcademicYear": 4,
+    "currentSemester": 1,
+    "totalDegreeCredits": null
+  },
+  "disclaimer": "Self-maintained personal academic record. This is not an official SLIIT transcript.",
+  "gradingScale": [
+    {
+      "grade": "A+",
+      "gpv": 4,
+      "minMarks": 90,
+      "maxMarks": 100,
+      "pass": true
+    },
+    {
+      "grade": "A",
+      "gpv": 4,
+      "minMarks": 80,
+      "maxMarks": 89,
+      "pass": true
+    },
+    {
+      "grade": "A-",
+      "gpv": 3.7,
+      "minMarks": 75,
+      "maxMarks": 79,
+      "pass": true
+    },
+    {
+      "grade": "B+",
+      "gpv": 3.3,
+      "minMarks": 70,
+      "maxMarks": 74,
+      "pass": true
+    },
+    {
+      "grade": "B",
+      "gpv": 3,
+      "minMarks": 65,
+      "maxMarks": 69,
+      "pass": true
+    },
+    {
+      "grade": "B-",
+      "gpv": 2.7,
+      "minMarks": 60,
+      "maxMarks": 64,
+      "pass": true
+    },
+    {
+      "grade": "C+",
+      "gpv": 2.3,
+      "minMarks": 55,
+      "maxMarks": 59,
+      "pass": true
+    },
+    {
+      "grade": "C",
+      "gpv": 2,
+      "minMarks": 45,
+      "maxMarks": 54,
+      "pass": true
+    },
+    {
+      "grade": "C-",
+      "gpv": 1.7,
+      "minMarks": 40,
+      "maxMarks": 44,
+      "pass": false
+    },
+    {
+      "grade": "D+",
+      "gpv": 1.3,
+      "minMarks": 35,
+      "maxMarks": 39,
+      "pass": false
+    },
+    {
+      "grade": "D",
+      "gpv": 1,
+      "minMarks": 30,
+      "maxMarks": 34,
+      "pass": false
+    },
+    {
+      "grade": "E",
+      "gpv": 0,
+      "minMarks": 0,
+      "maxMarks": 29,
+      "pass": false
+    }
+  ],
+  "semesters": [
+    {
+      "id": "y1s1",
+      "academicYear": 1,
+      "semesterNumber": 1,
+      "label": "Year 1 · Semester 1",
+      "period": "July 2023",
+      "status": "completed",
+      "approved": true,
+      "modules": [
+        {
+          "id": "it1040",
+          "code": "IT1040",
+          "name": "Communication Skills",
+          "credits": 3,
+          "grade": "C+",
+          "gpv": 2.3,
+          "gradePoints": 6.9,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it1020",
+          "code": "IT1020",
+          "name": "Introduction to Computer System",
+          "credits": 4,
+          "grade": "C+",
+          "gpv": 2.3,
+          "gradePoints": 9.2,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it1010",
+          "code": "IT1010",
+          "name": "Introduction to Programming",
+          "credits": 4,
+          "grade": "C",
+          "gpv": 2,
+          "gradePoints": 8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it1030",
+          "code": "IT1030",
+          "name": "Mathematics for Computing",
+          "credits": 4,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 10.8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        }
+      ],
+      "sourceTotals": {
+        "credits": 15,
+        "gradePoints": 34.9,
+        "gpa": 2.326666667
+      }
+    },
+    {
+      "id": "y1s2",
+      "academicYear": 1,
+      "semesterNumber": 2,
+      "label": "Year 1 · Semester 2",
+      "period": "January 2024",
+      "status": "completed",
+      "approved": true,
+      "modules": [
+        {
+          "id": "it1080",
+          "code": "IT1080",
+          "name": "English for Academic Purposes",
+          "credits": 3,
+          "grade": "C+",
+          "gpv": 2.3,
+          "gradePoints": 6.9,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it1090",
+          "code": "IT1090",
+          "name": "Information System & Data Modeling",
+          "credits": 4,
+          "grade": "B+",
+          "gpv": 3.3,
+          "gradePoints": 13.2,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it1100",
+          "code": "IT1100",
+          "name": "Internet & Web Technologies",
+          "credits": 4,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 10.8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it1050",
+          "code": "IT1050",
+          "name": "Object Oriented Concepts",
+          "credits": 2,
+          "grade": "C",
+          "gpv": 2,
+          "gradePoints": 4,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it1060",
+          "code": "IT1060",
+          "name": "Software Process Modeling",
+          "credits": 3,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 8.1,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        }
+      ],
+      "sourceTotals": {
+        "credits": 16,
+        "gradePoints": 43,
+        "gpa": 2.6875
+      }
+    },
+    {
+      "id": "y2s1",
+      "academicYear": 2,
+      "semesterNumber": 1,
+      "label": "Year 2 · Semester 1",
+      "period": "July 2024",
+      "status": "completed",
+      "approved": true,
+      "modules": [
+        {
+          "id": "it2050",
+          "code": "IT2050",
+          "name": "Computer Network",
+          "credits": 4,
+          "grade": "C",
+          "gpv": 2,
+          "gradePoints": 8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it2040",
+          "code": "IT2040",
+          "name": "Database Management System",
+          "credits": 4,
+          "grade": "C",
+          "gpv": 2,
+          "gradePoints": 8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it2030",
+          "code": "IT2030",
+          "name": "Object Oriented Programming",
+          "credits": 4,
+          "grade": "B",
+          "gpv": 3,
+          "gradePoints": 12,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it2060",
+          "code": "IT2060",
+          "name": "Operating System and System Administration",
+          "credits": 4,
+          "grade": "C",
+          "gpv": 2,
+          "gradePoints": 8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it2020",
+          "code": "IT2020",
+          "name": "Software Engineering",
+          "credits": 4,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 10.8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        }
+      ],
+      "sourceTotals": {
+        "credits": 20,
+        "gradePoints": 46.8,
+        "gpa": 2.34
+      }
+    },
+    {
+      "id": "y2s2",
+      "academicYear": 2,
+      "semesterNumber": 2,
+      "label": "Year 2 · Semester 2",
+      "period": "January 2025",
+      "status": "completed",
+      "approved": true,
+      "modules": [
+        {
+          "id": "it2080",
+          "code": "IT2080",
+          "name": "IT Project",
+          "credits": 4,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 10.8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it2010",
+          "code": "IT2010",
+          "name": "Mobile Application Development",
+          "credits": 4,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 10.8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it2070",
+          "code": "IT2070",
+          "name": "Data Structures & Algorithms",
+          "credits": 4,
+          "grade": "C",
+          "gpv": 2,
+          "gradePoints": 8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it2110",
+          "code": "IT2110",
+          "name": "Probability & Statistics",
+          "credits": 3,
+          "grade": "C",
+          "gpv": 2,
+          "gradePoints": 6,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it2090",
+          "code": "IT2090",
+          "name": "Professional Skills",
+          "credits": 2,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 5.4,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it2100",
+          "code": "IT2100",
+          "name": "Employability Skills Development",
+          "credits": 0,
+          "grade": "A",
+          "gpv": 4,
+          "gradePoints": 0,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        }
+      ],
+      "sourceTotals": {
+        "credits": 17,
+        "gradePoints": 41,
+        "gpa": 2.411764706
+      }
+    },
+    {
+      "id": "y3s2",
+      "academicYear": 3,
+      "semesterNumber": 2,
+      "label": "Year 3 · Semester 2",
+      "period": "July 2025",
+      "status": "completed",
+      "approved": true,
+      "modules": [
+        {
+          "id": "it3090",
+          "code": "IT3090",
+          "name": "Business Management for IT",
+          "credits": 3,
+          "grade": "B+",
+          "gpv": 3.3,
+          "gradePoints": 9.9,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it3080",
+          "code": "IT3080",
+          "name": "Data Science & Analytics",
+          "credits": 4,
+          "grade": "A-",
+          "gpv": 3.7,
+          "gradePoints": 14.8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it3060",
+          "code": "IT3060",
+          "name": "Human Computer Interaction",
+          "credits": 4,
+          "grade": "B+",
+          "gpv": 3.3,
+          "gradePoints": 13.2,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it3070",
+          "code": "IT3070",
+          "name": "Information Assurance & Security",
+          "credits": 4,
+          "grade": "A",
+          "gpv": 4,
+          "gradePoints": 16,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        }
+      ],
+      "sourceTotals": {
+        "credits": 15,
+        "gradePoints": 53.9,
+        "gpa": 3.593333333
+      }
+    },
+    {
+      "id": "y3s1",
+      "academicYear": 3,
+      "semesterNumber": 1,
+      "label": "Year 3 · Semester 1",
+      "period": "January 2026",
+      "status": "completed",
+      "approved": true,
+      "modules": [
+        {
+          "id": "it3020",
+          "code": "IT3020",
+          "name": "Database Systems",
+          "credits": 4,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 10.8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it3040",
+          "code": "IT3040",
+          "name": "ITPM",
+          "credits": 4,
+          "grade": "B+",
+          "gpv": 3.3,
+          "gradePoints": 13.2,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it3010",
+          "code": "IT3010",
+          "name": "Network Design and Management",
+          "credits": 4,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 10.8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it3030",
+          "code": "IT3030",
+          "name": "Programming Applications and Frameworks",
+          "credits": 4,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 10.8,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "esd-y3s1",
+          "code": "",
+          "name": "Employability Skills Development",
+          "credits": 1,
+          "grade": "B-",
+          "gpv": 2.7,
+          "gradePoints": 2.7,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        }
+      ],
+      "sourceTotals": {
+        "credits": 17,
+        "gradePoints": 48.3,
+        "gpa": 2.841176471
+      }
+    },
+    {
+      "id": "y4s1",
+      "academicYear": 4,
+      "semesterNumber": 1,
+      "label": "Year 4 · Semester 1",
+      "period": "July 2026",
+      "status": "pending",
+      "approved": false,
+      "modules": [
+        {
+          "id": "it4030",
+          "code": "IT4030",
+          "name": "Internet of Things",
+          "credits": 4,
+          "grade": "B",
+          "gpv": 3,
+          "gradePoints": 12,
+          "status": "final",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true
+        },
+        {
+          "id": "it4090",
+          "code": "IT4090",
+          "name": "Cloud Computing",
+          "credits": 4,
+          "grade": null,
+          "gpv": null,
+          "gradePoints": null,
+          "status": "pending",
+          "attempt": 1,
+          "includeInGpa": true,
+          "includeInDegreeCredits": true,
+          "assessmentNotes": "Final result pending. Spreadsheet partial ratio is not a semester GPA."
+        }
+      ]
+    }
+  ]
+}

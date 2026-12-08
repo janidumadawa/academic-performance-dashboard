@@ -1,0 +1,16 @@
+{
+  "name": "academic-performance-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["packages/*", "apps/dashboard/frontend", "apps/admin/frontend"],
+  "scripts": {
+    "dev:dashboard": "npm run dev -w @academic/dashboard",
+    "dev:admin": "npm run dev -w @academic/admin",
+    "build:dashboard": "npm run build -w @academic/dashboard",
+    "build:admin": "npm run build -w @academic/admin",
+    "typecheck": "tsc --noEmit -p packages/academic-core/tsconfig.json && npm run typecheck -w @academic/dashboard && npm run typecheck -w @academic/admin",
+    "test": "vitest run",
+    "lint": "npm run lint -w @academic/dashboard && npm run lint -w @academic/admin"
+  },
+  "devDependencies": { "@types/node": "^22.10.2", "typescript": "^5.7.2", "vitest": "^2.1.8" }
+}
